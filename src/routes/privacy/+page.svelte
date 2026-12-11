@@ -2,7 +2,7 @@
 	import Seo from '#lib/components/Seo.svelte';
 	import { site } from '#lib/data/site.ts';
 
-	const updated = 'November 2026';
+	const updated = 'December 2026';
 	/** Generated from this page by `npm run pdf:privacy`. Regenerate whenever the policy changes. */
 	const pdfPath = '/docs/greylight-privacy-policy.pdf';
 
@@ -91,6 +91,7 @@
 							<li>session audio, transcripts and draft notes, where you consent to a session being recorded (see section 6)</li>
 							<li>reflections, completed tasks and questionnaire responses (such as the K10, DASS-21, PHQ-9 or GAD-7) that you submit through the client app or secure assessment links</li>
 							<li>information you submit through this website's contact or referral forms</li>
+							<li>enquiry details my practice team records when you contact us, including what you'd like help with, your funding, availability and any preferences for your psychologist (see section 6)</li>
 						</ul>
 						<p>
 							Health information is sensitive information under the Privacy Act. I only collect it with your
@@ -113,6 +114,7 @@
 						<p>Where possible, I collect information directly from you, for example when you:</p>
 						<ul class="bullet-list">
 							<li>contact me by phone, email or through this website</li>
+							<li>talk with my practice team when they call you about your enquiry or a referral</li>
 							<li>book an appointment or a free connection call online through Halaxy</li>
 							<li>complete intake, consent or assessment forms</li>
 							<li>attend sessions in person or by telehealth</li>
@@ -157,6 +159,56 @@
 								its services. Halaxy states that it never sells identifiable personal information.
 							</li>
 						</ul>
+						<h3>Enquiries and matching (PracFlow)</h3>
+						<p>
+							When you contact my practice, whether through this website's forms, by phone or email, in person, or
+							after your GP or another practitioner refers you, my practice team calls you and records your enquiry in
+							<strong>PracFlow</strong>, my own intake and matching system. PracFlow helps match you with the right
+							psychologist and keeps track of your enquiry until you've finished seeing us.
+						</p>
+						<ul class="bullet-list">
+							<li>
+								<strong>What it keeps:</strong> your name, email address, phone number, how you'd like to be contacted, a
+								parent or guardian's name and phone number if you're 16 or 17, anything you tell us about what's bringing
+								you in, and your answers about your funding, when you're available and any preferences for your
+								psychologist. If you've enquired before and give the same name and email address, your enquiries are
+								linked so you don't have to start again. For website enquiries, it can also keep the campaign tags that
+								show which advertisement or link brought you to the website (see section 13).
+							</li>
+							<li>
+								<strong>Optional care preferences:</strong> we may ask whether you'd like a psychologist who offers
+								culturally safe care for Aboriginal and Torres Strait Islander people, is LGBTQIA+-affirming or
+								neurodiversity-affirming, is experienced with culturally and linguistically diverse, migrant or refugee
+								clients, or is faith-sensitive, and which language you'd like sessions in. Some of these answers can say
+								something about your cultural background, sexuality or religion, which the law treats as sensitive
+								information. You don't have to answer. They're used only to suggest psychologists who suit you, and
+								deleted 30 days after your enquiry closes or you finish seeing us.
+							</li>
+							<li>
+								<strong>Who can see your details:</strong> me and my practice administrator; the psychologist we offer
+								your enquiry to, while they decide whether they're the right fit (if they can't take you, or don't reply
+								in time, they no longer see your details); and your psychologist, once they've agreed to see you. Every
+								time someone opens your details, it's recorded.
+							</li>
+							<li>
+								<strong>What it's used for:</strong> to reply to your enquiry, match you with a psychologist, email you an
+								acknowledgement with your reference number, let you know when a psychologist has confirmed they can see
+								you (or that you're on the waitlist, if you choose to wait), and, if you later want to change
+								psychologist within the practice, to help with that without starting again.
+							</li>
+							<li>
+								<strong>Where it's kept:</strong> PracFlow is hosted by Render (Render Services, Inc.) on servers in
+								<strong>Singapore</strong> (see section 8). Emails PracFlow sends you go through Resend. Your information
+								isn't used for advertising or shared outside the practice except as this policy describes.
+							</li>
+						</ul>
+						<h3>Paying the psychologists who work with me</h3>
+						<p>
+							I also use appointment and payment records from Halaxy to work out what I pay the psychologists who work
+							with me. PracFlow reads these records (it can't change them) and keeps only appointment dates, session types
+							and amounts, with Halaxy's own reference numbers. Your name is shown to my practice team and your
+							psychologist when they check a pay statement, but isn't copied or kept.
+						</p>
 						<h3>Clinical notes and between-session support (InterSession)</h3>
 						<p>
 							I use <strong>InterSession</strong> (InterSession Group Pty Ltd), an Australian practice platform built
@@ -225,12 +277,18 @@
 					<section id="overseas">
 						<h2>8. Overseas disclosure</h2>
 						<p>
-							Your records are stored in Australia: your client, appointment and billing records in Halaxy, and
-							your clinical notes on InterSession's servers in Sydney. Halaxy only sends information overseas
+							Your clinical records are stored in Australia: your client, appointment and billing records in Halaxy,
+							and your clinical notes on InterSession's servers in Sydney. Halaxy only sends information overseas
 							through integrations I choose to connect, such as accounting software. Some of my other service
-							providers process information outside Australia, mainly in the <strong>United States</strong>:
+							providers process information outside Australia, in <strong>Singapore</strong> and mainly in the
+							<strong>United States</strong>:
 						</p>
 						<ul class="bullet-list">
+							<li>
+								<strong>Enquiries (PracFlow):</strong> your enquiry details, and the pay statement records described in
+								section 6, are stored by Render on servers in Singapore. Emails PracFlow sends you are delivered by
+								Resend, which may process them in the United States.
+							</li>
 							<li>
 								<strong>Session transcription:</strong> recorded audio is transcribed by Soniox (with Deepgram as a
 								backup) in the United States. Audio is processed transiently and not stored.
@@ -249,6 +307,10 @@
 								<strong>Advertising:</strong> the website uses the Meta Pixel, which sends website visit information
 								(not form contents or clinical information) to Meta Platforms in the United States. See section 13.
 							</li>
+							<li>
+								<strong>Page analytics:</strong> my advertising landing page and the thank-you page use Microsoft Clarity,
+								which processes how those pages are used (with anything typed hidden) in the United States. See section 13.
+							</li>
 						</ul>
 						<p>
 							Before using an overseas provider, I take reasonable steps to make sure it handles personal
@@ -262,6 +324,7 @@
 						<p>I take reasonable steps to protect your information from misuse, interference, loss, and unauthorised access, modification or disclosure, including:</p>
 						<ul class="bullet-list">
 							<li>storing client, appointment and billing records in Halaxy, on Australian servers, encrypted and backed up daily</li>
+							<li>keeping enquiries in PracFlow, on servers in Singapore, sent over encrypted connections, with two-factor sign-in for everyone who uses it, access limited by role, and a record of every time someone views your details</li>
 							<li>storing clinical notes in InterSession, on Australian servers, encrypted at rest (AES-256) and in transit (TLS 1.3)</li>
 							<li>not keeping session audio once it has been transcribed</li>
 							<li>using an encrypted telehealth platform</li>
@@ -288,8 +351,11 @@
 							until you turn 25, whichever is later. After that, records are securely destroyed or de-identified.
 						</p>
 						<p>
-							Website enquiries from people who don't go on to become clients are deleted once they're no
-							longer needed.
+							Your enquiry details in PracFlow are kept while you're a client, and for 7 years after you finish seeing
+							us or your enquiry closes (9 years if you were 16 or 17 when you enquired). I then confirm they're
+							deleted. Answers used only for matching, including any care preferences, are deleted sooner: 30 days
+							after your enquiry closes or you finish. Emails sent through this website's forms are kept in my
+							practice inbox under the same rules as other correspondence.
 						</p>
 					</section>
 
@@ -300,6 +366,11 @@
 							you believe is inaccurate, out of date, incomplete or misleading. Please email
 							<a href="mailto:{site.email}">{site.email}</a>. There is no charge to make a request, and I will
 							respond within 30 days.
+						</p>
+						<p>
+							This includes the details recorded about your enquiry in PracFlow, which I can show you or correct. Once
+							you've finished seeing us, or your enquiry has closed, you can also ask me to delete your enquiry details
+							sooner; I'll do so unless the law requires me to keep them.
 						</p>
 						<p>
 							In limited circumstances the law allows me to refuse access, for example where giving access
@@ -346,6 +417,14 @@
 							</li>
 						</ul>
 						<p>
+							<strong>Microsoft Clarity.</strong> On my advertising landing page and the thank-you page you see after
+							sending an enquiry (and only those two pages), I use Microsoft Clarity to see how people use them, such
+							as clicks, scrolling and replays of visits with what's typed hidden, so I can improve them. Anything you
+							type into the enquiry form is masked and isn't recorded. Clarity uses cookies, and Microsoft processes this
+							information in the United States and other countries under its own
+							<a href="https://privacy.microsoft.com/privacystatement" rel="noopener">privacy statement</a>.
+						</p>
+						<p>
 							You can limit this by adjusting your
 							<a href="https://www.facebook.com/adpreferences/ad_settings" rel="noopener">Meta ad preferences</a>,
 							blocking third-party cookies in your browser, or using a tracker-blocking browser or extension. The
@@ -366,10 +445,18 @@
 					<section id="automated">
 						<h2>14. Automated decision-making</h2>
 						<p>
-							I use AI to help draft documentation (see section 6), but I do not use computer programs, including
-							artificial intelligence, to make decisions, or to substantially and directly assist in making
-							decisions, that could reasonably be expected to significantly affect your rights or interests.
-							Every draft is reviewed by me, and all clinical decisions about your care are made by me.
+							I use AI to help draft documentation (see section 6). Every draft is reviewed by your psychologist, and
+							all clinical decisions about your care are made by your psychologist.
+						</p>
+						<p>
+							PracFlow uses your enquiry answers (what you'd like help with, your age group, state, funding,
+							availability and preferences) to suggest which of our psychologists suit you. A psychologist isn't
+							suggested if they don't work with something you described, don't see your age group or accept your
+							funding, are on leave or have no room for new clients, or, if you asked for a psychologist of a particular
+							gender, aren't that gender (while one is available). If you're 16 or 17, they also need a current Working
+							With Children Check for your state. Your availability, language and optional care preferences only change
+							the order; they never rule anyone out. A person on my practice team always decides who to offer your
+							enquiry to, after talking with you, and the psychologist decides whether to take you on.
 						</p>
 					</section>
 

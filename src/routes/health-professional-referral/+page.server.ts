@@ -2,6 +2,7 @@ import { fail } from '@sveltejs/kit';
 import { EMAIL_RE, escapeHtml as escape, sendToPractice, type Attachment } from '#lib/server/email.ts';
 import { referralLimits } from '#lib/data/site.ts';
 import { readCampaign, campaignLine, campaignHtml } from '#lib/server/utm.ts';
+import { sendToPracFlow } from '#lib/server/pracflow.ts';
 import type { Actions } from './$types';
 
 export const prerender = false;
@@ -96,6 +97,11 @@ export const actions: Actions = {
 			attachments
 		});
 		if (!sent) return fail(502, { values, errors: {}, formError: true });
+		// Also into PracFlow: the patient's name and who referred them only (details and attachments stay in the email).
+		await sendToPracFlow(
+			{ form: 'gp-referral', name: patient.slice(0, 100), sender: [values.referrerName, values.referrerPractice].filter(Boolean).join(', ').slice(0, 200) },
+			campaign
+		);
 		return { success: true };
 	}
 };

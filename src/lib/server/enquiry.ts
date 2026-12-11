@@ -1,6 +1,7 @@
 import { fail } from '@sveltejs/kit';
 import { EMAIL_RE, escapeHtml as escape, sendToPractice } from './email.ts';
 import { readCampaign, campaignLine, campaignHtml } from './utm.ts';
+import { sendToPracFlow } from './pracflow.ts';
 
 /**
  * Shared handler for the enquiry form (contact page and landing page).
@@ -34,5 +35,7 @@ export async function handleEnquiry(request: Request, opts: { tag: string; page:
 			campaignHtml(campaign)
 	});
 	if (!sent) return fail(502, { values, errors: {}, formError: true });
+	// Also into PracFlow, for Admin to complete (the email above is unchanged).
+	await sendToPracFlow({ form: opts.page === '/start' ? 'start' : 'contact', name, email, message }, campaign);
 	return { success: true as const };
 }

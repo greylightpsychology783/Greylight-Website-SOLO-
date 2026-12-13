@@ -21,3 +21,5 @@
 .pg-contact .contact-page .form { padding:var(--space-5) var(--space-6) }
 .pg-contact .contact-page textarea { min-height:6.5rem;height:6.5rem }
 .pg-contact .contact-page .notice { margin-top:var(--space-5) }
+/* The page is just this section, so it fills the screen and the footer stays below the fold. */
+.pg-contact .contact-page>.section { min-height:calc(100svh - var(--nav-height));display:grid;align-content:center }

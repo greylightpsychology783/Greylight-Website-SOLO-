@@ -22,8 +22,17 @@
 		tag('self-direction', 'mens-issues', "Men's Issues")
 	];
 	const totalConcerns = clusters.reduce((n, c) => n + c.concerns.length, 0);
-	const headline =
-		"No matter what you're experiencing, I'm here to help you close the gap towards the life you seek.";
+	const headline = 'What I can help with';
+	// Draft one-liners for the area cards (for Jake to approve).
+	const areaBlurbs: Record<string, string> = {
+		anxiety: 'When worry, panic or dread is running the show.',
+		ocd: 'When intrusive thoughts and rituals take up your day.',
+		trauma: 'When the past keeps showing up in the present.',
+		depression: 'When everything feels heavy, flat or hard to start.',
+		relationships: 'When the same patterns keep repeating with the people you care about.',
+		'self-direction': 'When your inner critic is loud or you feel unsure who you are.',
+		transitions: 'When stress, change or work pressure is wearing you down.'
+	};
 
 	const steps = [
 		{
@@ -122,26 +131,31 @@
 	</div>
 </section>
 
-<section class="statement" aria-label="How I help">
+<section class="statement" aria-labelledby="areas-heading">
 	<div class="container container-lg">
-		<h2 class="headline">{headline}</h2>
-		<div class="cluster-group">
-			<ul class="clusters">
-				{#each clusters as c (c.slug)}
-					<li>
-						<div class="theme-group"><Mark shape={c.shape} tone={c.tone} /> <span class="theme">{c.title}</span></div>
-						<p class="tags">
-							{#each c.concerns as concern (concern.id)}<a class="tag-link" href={clusterHref(c, concern.id)}>{concern.title}</a>{/each}
-						</p>
-					</li>
-				{/each}
-			</ul>
+		<div class="areas-intro">
+			<h2 class="headline" id="areas-heading">{headline}</h2>
+			<p class="areas-lede">Choose an area to see how I work with it.</p>
 		</div>
-		<a class="see-all" href="/how-i-help">See all I help with <span class="arrow" aria-hidden="true">→</span></a>
-		<div class="break-end">
-			<p class="break-line">Finding the right fit matters. Let's start with a quick, free chat.</p>
-			<div class="break-cta"><a class="btn primary md" href={site.bookingLink}>Book a connection call</a></div>
-		</div>
+		<ul class="area-cards">
+			{#each clusters as c (c.slug)}
+				<li>
+					<a class="area-card" href={clusterHref(c)}>
+						<Mark shape={c.shape} tone={c.tone} size="lg" />
+						<span class="area-name">{c.title}</span>
+						<span class="area-blurb">{areaBlurbs[c.slug] ?? ''}</span>
+						<span class="area-arrow" aria-hidden="true"><Icon name="arrow" /></span>
+					</a>
+				</li>
+			{/each}
+			<li>
+				<a class="area-card area-card--cta" href={site.bookingLink}>
+					<span class="area-name">Not sure where you fit?</span>
+					<span class="area-blurb">Book a free 15-minute call and we'll work it out together.</span>
+					<span class="area-arrow" aria-hidden="true"><Icon name="arrow" /></span>
+				</a>
+			</li>
+		</ul>
 	</div>
 </section>
 

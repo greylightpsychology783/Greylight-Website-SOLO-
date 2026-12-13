@@ -94,29 +94,6 @@
 	</div>
 </section>
 
-<section class="statement" aria-label="How I help">
-	<div class="container container-lg">
-		<h2 class="headline">{headline}</h2>
-		<div class="cluster-group">
-			<ul class="clusters">
-				{#each clusters as c (c.slug)}
-					<li>
-						<div class="theme-group"><Mark shape={c.shape} tone={c.tone} /> <span class="theme">{c.title}</span></div>
-						<p class="tags">
-							{#each c.concerns as concern (concern.id)}<a class="tag-link" href={clusterHref(c, concern.id)}>{concern.title}</a>{/each}
-						</p>
-					</li>
-				{/each}
-			</ul>
-		</div>
-		<a class="see-all" href="/how-i-help">See all I help with <span class="arrow" aria-hidden="true">→</span></a>
-		<div class="break-end">
-			<p class="break-line">Finding the right fit matters. Let's start with a quick, free chat.</p>
-			<div class="break-cta"><a class="btn primary md" href={site.bookingLink}>Book a connection call</a></div>
-		</div>
-	</div>
-</section>
-
 <section class="section meet" aria-labelledby="meet-heading">
 	<div class="container container-lg">
 		<div class="meet-grid">
@@ -141,6 +118,29 @@
 					<a class="btn secondary md" href={site.bookingLink}>Book a free call</a>
 				</div>
 			</div>
+		</div>
+	</div>
+</section>
+
+<section class="statement" aria-label="How I help">
+	<div class="container container-lg">
+		<h2 class="headline">{headline}</h2>
+		<div class="cluster-group">
+			<ul class="clusters">
+				{#each clusters as c (c.slug)}
+					<li>
+						<div class="theme-group"><Mark shape={c.shape} tone={c.tone} /> <span class="theme">{c.title}</span></div>
+						<p class="tags">
+							{#each c.concerns as concern (concern.id)}<a class="tag-link" href={clusterHref(c, concern.id)}>{concern.title}</a>{/each}
+						</p>
+					</li>
+				{/each}
+			</ul>
+		</div>
+		<a class="see-all" href="/how-i-help">See all I help with <span class="arrow" aria-hidden="true">→</span></a>
+		<div class="break-end">
+			<p class="break-line">Finding the right fit matters. Let's start with a quick, free chat.</p>
+			<div class="break-cta"><a class="btn primary md" href={site.bookingLink}>Book a connection call</a></div>
 		</div>
 	</div>
 </section>

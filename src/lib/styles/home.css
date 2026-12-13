@@ -134,3 +134,15 @@
 }
 /* The hero fills the screen, so the next section doesn't peek in at the bottom on taller screens. */
 .hero { min-height:calc(100svh - var(--nav-height));display:grid;align-content:center }
+/* Why Greylight: centred heading, three equal white cards with the shape above each title, one centred button. */
+.why .why-copy.why-copy--full { max-width:none;align-items:center;text-align:center;gap:clamp(var(--space-8),4vw,var(--space-12)) }
+.why .why-copy--full .why-intro { max-width:46rem;margin-inline:auto }
+.why .why-copy--full .headline { text-wrap:balance }
+.why .pillars.pillars--row { width:100%;gap:var(--space-5);text-align:left }
+.why .pillars--row .pillar { grid-template-columns:1fr;gap:var(--space-4);padding:clamp(var(--space-6),2.5vw,var(--space-8));border-radius:var(--radius-lg);background:var(--color-white);box-shadow:var(--shadow-sm) }
+.why .pillars--row .shape { width:1.75rem;height:1.75rem;margin-top:0 }
+.why .pillars--row .pillar-text { gap:var(--space-2) }
+.why .pillars--row .pillar-text strong { font-size:var(--font-size-600) }
+.why .tone-blue-strong { background:var(--color-blue-600) }
+.why .why-copy--full .why-actions { justify-content:center }
+@media (min-width:52rem) { .why .pillars.pillars--row { grid-template-columns:repeat(3,minmax(0,1fr)) } }

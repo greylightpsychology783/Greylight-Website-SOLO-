@@ -169,7 +169,7 @@
 						</div>
 					</li>
 					<li class="pillar">
-						<span class="shape shape-leaf-tr tone-blue" aria-hidden="true"></span>
+						<span class="shape shape-leaf-tr tone-blue-strong" aria-hidden="true"></span>
 						<div class="pillar-text">
 							<strong>Versatility.</strong>
 							<span>Every session is tailored to your goals, preferences and pace, offering support that evolves with your needs and story.</span>
@@ -178,7 +178,6 @@
 				</ul>
 				<div class="why-actions">
 					<a class="btn primary md" href={site.bookingLink}>Book a free call <Icon name="arrow" /></a>
-					<a class="btn secondary md" href="/about">About me</a>
 				</div>
 			</div>
 		</div>

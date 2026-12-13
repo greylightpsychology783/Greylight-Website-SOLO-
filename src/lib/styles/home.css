@@ -146,23 +146,26 @@
 .why .tone-blue-strong { background:var(--color-blue-600) }
 .why .why-copy--full .why-actions { justify-content:center }
 @media (min-width:52rem) { .why .pillars.pillars--row { grid-template-columns:repeat(3,minmax(0,1fr)) } }
-/* What I can help with: seven clickable area cards plus a booking card, on the warm background. */
-.statement .areas-intro { text-align:center;max-width:44rem;margin-inline:auto }
-.statement .areas-intro .headline { text-wrap:balance }
-.statement .areas-lede { margin:var(--space-4) auto 0;font-size:var(--font-size-400);color:color-mix(in oklab,var(--color-brand-ink),transparent 25%) }
-.statement .area-cards { list-style:none;margin:clamp(var(--space-8),4vw,var(--space-12)) 0 0;padding:0;display:grid;gap:var(--space-4);grid-template-columns:repeat(auto-fill,minmax(min(100%,15rem),1fr)) }
-.statement .area-cards li { max-width:none;display:flex }
-.statement .area-card { position:relative;display:flex;flex-direction:column;gap:var(--space-2);width:100%;padding:var(--space-6) var(--space-6) var(--space-12);border-radius:var(--radius-lg);background:var(--color-white);box-shadow:var(--shadow-sm);color:var(--color-brand-ink);text-decoration:none;transition:transform var(--duration-base) var(--ease-standard),box-shadow var(--duration-base) var(--ease-standard) }
-.statement .area-card:hover { transform:translateY(-3px);box-shadow:var(--shadow-md) }
-.statement .area-card:focus-visible { outline:3px solid var(--color-focus-ring);outline-offset:3px }
-.statement .area-card .mark { margin-bottom:var(--space-3) }
-.statement .area-card .mark.tone-blue { background:var(--color-blue-600) }
-.statement .area-name { font-family:var(--font-family-heading);font-size:var(--font-size-600);line-height:1.15;letter-spacing:var(--tracking-snug) }
-.statement .area-blurb { font-size:var(--font-size-300);line-height:1.5;color:var(--color-text-muted);text-wrap:pretty }
-.statement .area-arrow { position:absolute;left:var(--space-6);bottom:var(--space-5);display:inline-flex;color:var(--color-primary);transition:transform var(--duration-base) var(--ease-standard) }
-.statement .area-card:hover .area-arrow { transform:translateX(4px) }
-.statement .area-card--cta { background:var(--color-primary);color:var(--color-white);justify-content:center }
-.statement .area-card--cta .area-blurb { color:color-mix(in oklab,var(--color-white),transparent 12%) }
-.statement .area-card--cta .area-arrow { color:var(--color-white) }
-@media (min-width:64rem) { .statement .area-cards { grid-template-columns:repeat(4,minmax(0,1fr)) } }
-.statement .area-card .mark { align-self:flex-start;width:2.25rem;height:2.25rem;margin:0 0 var(--space-3) }
+/* What I can help with: heading and booking button on the left, large editorial rows on the right. */
+.statement .areas-split { display:grid;gap:clamp(var(--space-8),5vw,var(--space-16)) }
+.statement .areas-side { display:flex;flex-direction:column;align-items:flex-start;gap:var(--space-5) }
+.statement .areas-side .eyebrow { margin:0;color:var(--color-primary-active) }
+.statement .areas-side .headline { margin:0;font-size:clamp(var(--font-size-800),4.2vw,3.75rem);line-height:1.02 }
+.statement .areas-lede { margin:0;max-width:24rem;font-size:var(--font-size-400);line-height:1.55;color:color-mix(in oklab,var(--color-brand-ink),transparent 22%) }
+.statement .area-rows { list-style:none;margin:0;padding:0;border-top:1px solid color-mix(in oklab,var(--color-brand-ink),transparent 75%) }
+.statement .area-rows li { max-width:none;border-bottom:1px solid color-mix(in oklab,var(--color-brand-ink),transparent 75%) }
+.statement .area-row { display:grid;grid-template-columns:2.5rem minmax(0,1fr) auto;align-items:center;gap:var(--space-4);padding:clamp(var(--space-4),1.6vw,var(--space-6)) var(--space-3);color:var(--color-brand-ink);text-decoration:none;border-radius:var(--radius-md);transition:background-color var(--duration-base) var(--ease-standard) }
+.statement .area-num { font-size:var(--font-size-200);font-weight:var(--font-weight-semibold);letter-spacing:var(--tracking-wide);color:var(--color-primary-active);font-variant-numeric:tabular-nums }
+.statement .area-text { display:flex;flex-direction:column;gap:var(--space-1) }
+.statement .area-name { font-family:var(--font-family-heading);font-size:clamp(var(--font-size-600),2.2vw,var(--font-size-800));line-height:1.1;letter-spacing:var(--tracking-tight);transition:color var(--duration-base) var(--ease-standard) }
+.statement .area-blurb { font-size:var(--font-size-300);line-height:1.45;color:color-mix(in oklab,var(--color-brand-ink),transparent 32%);text-wrap:pretty }
+.statement .area-go { display:inline-flex;align-items:center;justify-content:center;width:2.5rem;height:2.5rem;border-radius:var(--radius-pill);border:1px solid color-mix(in oklab,var(--color-brand-ink),transparent 70%);color:var(--color-brand-ink);transition:background-color var(--duration-base) var(--ease-standard),border-color var(--duration-base) var(--ease-standard),color var(--duration-base) var(--ease-standard),transform var(--duration-base) var(--ease-standard) }
+.statement .area-row:hover { background:color-mix(in oklab,var(--color-white),transparent 55%) }
+.statement .area-row:hover .area-name { color:var(--color-primary-active) }
+.statement .area-row:hover .area-go { background:var(--color-primary);border-color:var(--color-primary);color:var(--color-white);transform:translateX(4px) }
+.statement .area-row:focus-visible { outline:3px solid var(--color-focus-ring);outline-offset:2px }
+@media (min-width:60rem) {
+  .statement .areas-split { grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:start }
+  .statement .areas-side { position:sticky;top:calc(var(--nav-height) + var(--space-12)) }
+}
+@media (max-width:40rem) { .statement .area-row { grid-template-columns:1.75rem minmax(0,1fr) auto;gap:var(--space-3);padding-inline:0 } }

@@ -133,29 +133,28 @@
 
 <section class="statement" aria-labelledby="areas-heading">
 	<div class="container container-lg">
-		<div class="areas-intro">
-			<h2 class="headline" id="areas-heading">{headline}</h2>
-			<p class="areas-lede">Choose an area to see how I work with it.</p>
+		<div class="areas-split">
+			<div class="areas-side">
+				<p class="eyebrow">How I help</p>
+				<h2 class="headline" id="areas-heading">{headline}</h2>
+				<p class="areas-lede">Seven areas I work with most. Not sure where you fit? A free 15-minute call is the easiest way to find out.</p>
+				<a class="btn primary md" href={site.bookingLink}>Book a free call <Icon name="arrow" /></a>
+			</div>
+			<ul class="area-rows">
+				{#each clusters as c, i (c.slug)}
+					<li>
+						<a class="area-row" href={clusterHref(c)}>
+							<span class="area-num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+							<span class="area-text">
+								<span class="area-name">{c.title}</span>
+								<span class="area-blurb">{areaBlurbs[c.slug] ?? ''}</span>
+							</span>
+							<span class="area-go" aria-hidden="true"><Icon name="arrow" /></span>
+						</a>
+					</li>
+				{/each}
+			</ul>
 		</div>
-		<ul class="area-cards">
-			{#each clusters as c (c.slug)}
-				<li>
-					<a class="area-card" href={clusterHref(c)}>
-						<Mark shape={c.shape} tone={c.tone} size="lg" />
-						<span class="area-name">{c.title}</span>
-						<span class="area-blurb">{areaBlurbs[c.slug] ?? ''}</span>
-						<span class="area-arrow" aria-hidden="true"><Icon name="arrow" /></span>
-					</a>
-				</li>
-			{/each}
-			<li>
-				<a class="area-card area-card--cta" href={site.bookingLink}>
-					<span class="area-name">Not sure where you fit?</span>
-					<span class="area-blurb">Book a free 15-minute call and we'll work it out together.</span>
-					<span class="area-arrow" aria-hidden="true"><Icon name="arrow" /></span>
-				</a>
-			</li>
-		</ul>
 	</div>
 </section>
 

@@ -16,3 +16,6 @@
   .pg-services .reversed { direction:rtl }
   .pg-services .reversed>* { direction:ltr }
 }
+/* In the header (not yet stuck) the area icons sit a little higher, with space beneath them. */
+.pg-services .quick-nav--clusters:not(.stuck) .quick-nav-track { padding-bottom:clamp(var(--space-8),7svh,var(--space-16)) }
+.pg-services .quick-nav--clusters:not(.stuck) { border-bottom-color:transparent }

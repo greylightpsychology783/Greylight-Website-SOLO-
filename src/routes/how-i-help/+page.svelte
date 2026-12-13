@@ -3,6 +3,8 @@
 	import Mark from '#lib/components/Mark.svelte';
 	import Icon from '#lib/components/Icon.svelte';
 	import { stuck } from '#lib/components/stuck.ts';
+	import { fillScreen } from '#lib/components/fillScreen.ts';
+	let areaBar = $state<HTMLElement | null>(null);
 	import { clusters, clusterHref } from '#lib/data/services.ts';
 	import { site } from '#lib/data/site.ts';
 	import '#lib/styles/services.css';
@@ -25,7 +27,7 @@
 />
 
 <div class="pg-services">
-	<section class="page-hero page-hero--compact">
+	<section class="page-hero page-hero--compact hero-centre" use:fillScreen={areaBar}>
 		<div class="container container-md">
 			<div class="hero-text flow" style="--flow-space: var(--space-5);">
 				<p class="eyebrow">How I Help</p>
@@ -42,7 +44,7 @@
 		</div>
 	</section>
 
-	<nav class="quick-nav quick-nav--clusters" aria-label="Jump to area" use:stuck>
+	<nav class="quick-nav quick-nav--clusters" aria-label="Jump to area" use:stuck bind:this={areaBar}>
 		<div class="quick-nav-track">
 			{#each clusters as c (c.slug)}
 				<a href="#{c.slug}" class="quick-nav-link">

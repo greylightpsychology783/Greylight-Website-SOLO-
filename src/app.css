@@ -356,3 +356,4 @@ main { padding-top:calc(var(--nav-height)) }
 .faq-list { display:flex;flex-direction:column }
 /* Page headers fill the first screen, so the next section never peeks in at the bottom. */
 .hero-fill { min-height:calc(100svh - var(--nav-height));display:grid;align-content:center }
+.hero-centre { display:grid;align-content:center }

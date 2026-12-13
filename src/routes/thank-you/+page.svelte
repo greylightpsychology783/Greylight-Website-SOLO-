@@ -31,6 +31,7 @@
 			<p class="lp-thanks-lede">
 				Reaching out can be a big step, and I'm glad you did. I'll be in touch within 1 business day.
 			</p>
+			<div class="lp-thanks-cards">
 			<div class="lp-thanks-book surface-card flow">
 				<h2>Prefer to talk sooner?</h2>
 				<p>
@@ -48,6 +49,7 @@
 					call <strong>000</strong> now or go to your nearest emergency department.
 				</p>
 				<p>For 24-hour crisis support, contact Lifeline on <strong>13 11 14</strong>.</p>
+			</div>
 			</div>
 		</div>
 	</section>

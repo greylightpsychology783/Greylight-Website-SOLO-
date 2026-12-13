@@ -1,13 +1,15 @@
 /* books page — scoped */
 .pg-books .books-section { padding-top:var(--space-8) }
-.pg-books .books-hero { padding-block:calc(var(--nav-height) + var(--space-12)) var(--space-16);background:var(--color-section-light) }
-.pg-books .hero-grid { display:grid;gap:var(--space-8);align-items:end }
-.pg-books .hero-copy { max-width:44rem }
-.pg-books .lede { font-size:var(--font-size-400);color:var(--color-text-muted) }
-.pg-books .hero-note { padding:var(--space-5);border:1px solid color-mix(in oklab,var(--color-border),transparent 20%);border-radius:var(--radius-lg);background:color-mix(in oklab,var(--color-white),transparent 8%);box-shadow:var(--shadow-sm) }
-.pg-books .hero-support { padding-top:var(--space-5);border-top:1px solid var(--color-border) }
-.pg-books .note-label,.pg-books .book-audience { margin:0;font-size:var(--font-size-200);font-weight:var(--font-weight-semibold);letter-spacing:var(--tracking-wide);text-transform:uppercase }
-.pg-books .note-label { color:var(--color-primary-active) }
+/* Header: centred on white, matching the How I help headers. */
+.pg-books .books-hero { padding-block:clamp(var(--space-12),6vw,var(--space-16)) clamp(var(--space-10),5vw,var(--space-16));background:var(--color-white);text-align:center }
+.pg-books .hero-copy { max-width:46rem;margin-inline:auto;display:flex;flex-direction:column;align-items:center }
+.pg-books .hero-copy .eyebrow { margin:0 0 var(--space-4) }
+.pg-books .hero-copy h1 { margin:0;text-wrap:balance }
+.pg-books .lede { max-width:42rem;margin:var(--space-5) 0 0;font-size:var(--font-size-400);color:var(--color-text-muted);text-wrap:pretty }
+.pg-books .hero-actions { display:flex;flex-wrap:wrap;justify-content:center;gap:var(--space-3);margin-top:var(--space-8) }
+.pg-books .hero-note { max-width:40rem;margin:var(--space-8) 0 0;padding:var(--space-3) var(--space-5);border-radius:var(--radius-md);background:var(--color-terracotta-50);font-size:var(--font-size-200);line-height:1.55;color:var(--color-text-muted);text-wrap:pretty }
+.pg-books .hero-note strong { color:var(--color-text);font-weight:var(--font-weight-semibold) }
+.pg-books .book-audience { margin:0;font-size:var(--font-size-200);font-weight:var(--font-weight-semibold);letter-spacing:var(--tracking-wide);text-transform:uppercase }
 .pg-books .book-audience { color:var(--color-text-muted) }
 .pg-books .book-grid { padding:0;margin:0;list-style:none }
 .pg-books .book-grid>li { max-width:none }
@@ -29,9 +31,6 @@
 .pg-books .book-download:hover { color:var(--color-white) }
 .pg-books .book-download:hover:before { transform:scaleX(1);transform-origin:left center }
 .pg-books .download-notice { min-height:1.5em;margin-top:var(--space-5);color:var(--color-success);font-weight:var(--font-weight-medium) }
-@media(min-width:44rem) {
-  .pg-books .hero-grid { grid-template-columns:minmax(0,1fr) minmax(16rem,24rem) }
-}
 @media(min-width:64rem) {
   .pg-books .book-layout { grid-template-columns:minmax(12rem,18rem) minmax(0,1fr) }
   .pg-books .book-cover { width:100% }

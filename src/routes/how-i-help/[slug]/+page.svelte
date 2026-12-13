@@ -8,13 +8,12 @@
 
 	let { data } = $props();
 	const c = $derived(data.cluster);
-	const heroTone = $derived(c.tone === 'blue' ? 'tone-blue' : c.tone === 'ink' ? 'tone-ink' : 'tone-terracotta');
 </script>
 
 <Seo title={c.title} description={c.intro} />
 
 <div class="pg-service">
-	<section class="page-hero page-hero--compact {heroTone}">
+	<section class="page-hero page-hero--compact service-hero">
 		<div class="container container-md">
 			<div class="hero-text flow" style="--flow-space: var(--space-5);">
 				<span class="hero-mark"><Mark shape={c.shape} tone={c.tone} size="lg" /></span>

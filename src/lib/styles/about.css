@@ -103,3 +103,7 @@
   .pg-about .title-line { flex-direction:column;gap:0 }
   .pg-about .title-line .title-sep { display:none }
 }
+/* Header fits on one screen: less space above, breadcrumbs closer to the name. */
+.pg-about .page-hero--profile { padding-top:clamp(var(--space-6),3vw,var(--space-10));padding-bottom:clamp(var(--space-8),4vw,var(--space-12)) }
+.pg-about .page-hero--profile .breadcrumbs { margin-bottom:var(--space-5) }
+.pg-about .page-hero--profile .portrait-column { width:min(100%,clamp(13rem,28vw,24rem),calc(100svh - var(--nav-height) - 8rem)) }

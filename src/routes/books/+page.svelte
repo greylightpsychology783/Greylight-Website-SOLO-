@@ -13,33 +13,29 @@
 
 <div class="pg-books">
 	<section class="books-hero">
-		<div class="container container-lg">
-			<div class="hero-grid">
-				<div class="hero-copy flow" style="--flow-space: var(--space-5);">
-					<p class="eyebrow">Books &amp; guides</p>
-					<h1 class="text-wrap-balance">Learn, heal, grow on your terms.</h1>
-					<p class="lede">
-						eBooks for people who feel confident applying therapeutic strategies on their own, or who
-						want to better understand what's involved in helping themselves or a loved one. Each guide
-						is self-paced, accessible, and grounded in evidence-based psychological practice.
-					</p>
-					<div class="hero-support flow" style="--flow-space: var(--space-3);">
-						<p>Seeking one-on-one support?</p>
-						<a class="btn primary md" href={site.bookingLink}>Book a free connection call</a>
-					</div>
+		<div class="container container-md">
+			<div class="hero-copy">
+				<p class="eyebrow">Books &amp; guides</p>
+				<h1>Learn, heal, grow on your terms.</h1>
+				<p class="lede">
+					eBooks for people who feel confident applying therapeutic strategies on their own, or who
+					want to better understand what's involved in helping themselves or a loved one. Each guide
+					is self-paced, accessible, and grounded in evidence-based psychological practice.
+				</p>
+				<div class="hero-actions">
+					<a class="btn primary md" href="#guides">See the guides <Icon name="arrow" /></a>
+					<a class="btn secondary md" href={site.bookingLink}>Book a free connection call</a>
 				</div>
-				<div class="hero-note flow" style="--flow-space: var(--space-3);">
-					<p class="note-label">How to use these resources</p>
-					<p>
-						These guides aren't a substitute for 1:1 therapy, medical advice, or emergency care, but
-						they can be a powerful companion to ongoing professional support.
-					</p>
-				</div>
+				<p class="hero-note">
+					<strong>How to use these resources:</strong> these guides aren't a substitute for 1:1 therapy,
+					medical advice, or emergency care, but they can be a powerful companion to ongoing
+					professional support.
+				</p>
 			</div>
 		</div>
 	</section>
 
-	<section class="section books-section">
+	<section class="section books-section" id="guides">
 		<div class="container container-lg">
 			<ul class="book-grid flow" style="--flow-space: var(--space-10);" aria-label="Greylight books">
 				{#each books as book (book.slug)}

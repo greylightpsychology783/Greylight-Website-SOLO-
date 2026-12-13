@@ -1,4 +1,8 @@
 /* service page — scoped */
+/* Header: plain white on every area, so the text and both buttons always read clearly. */
+.pg-service .service-hero { background:var(--color-white);padding-top:clamp(var(--space-12),6vw,var(--space-16));padding-bottom:clamp(var(--space-10),5vw,var(--space-16)) }
+.pg-service .service-hero .hero-text p { max-width:42rem;margin-inline:auto;font-size:var(--font-size-400);color:var(--color-text-muted);text-wrap:pretty }
+.pg-service .service-hero .hero-actions { padding-top:var(--space-4) }
 .pg-service .availability { display:flex;flex-wrap:wrap;justify-content:center;gap:var(--space-2) }
 .pg-service .status-tag { display:inline-flex;align-items:center;padding:var(--space-1) var(--space-3);border-radius:var(--radius-pill);font-size:var(--font-size-200);font-weight:var(--font-weight-medium);color:var(--color-text-muted);background:var(--color-surface-strong);border:1px solid var(--color-border) }
 .pg-service .status-tag.active { color:var(--color-brand-ink);background:var(--color-white);border-color:color-mix(in oklab,var(--color-brand-ink),transparent 78%) }

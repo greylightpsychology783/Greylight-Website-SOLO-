@@ -1,5 +1,5 @@
 /* fees page — scoped */
-.pg-fees .fees-hero { position:relative;overflow:hidden;padding-top:calc(var(--nav-height) + var(--space-12));padding-bottom:var(--space-16);background:radial-gradient(80% 70% at 85% 0%,color-mix(in oklab,var(--color-brand-warm),white 55%) 0%,transparent 60%),radial-gradient(60% 60% at 10% 40%,color-mix(in oklab,var(--color-blue-100),white 45%) 0%,transparent 65%),var(--color-section-white) }
+.pg-fees .fees-hero { position:relative;overflow:hidden;padding-top:clamp(var(--space-10),5vw,var(--space-16));padding-bottom:clamp(var(--space-10),5vw,var(--space-16));background:radial-gradient(80% 70% at 85% 0%,color-mix(in oklab,var(--color-brand-warm),white 55%) 0%,transparent 60%),radial-gradient(60% 60% at 10% 40%,color-mix(in oklab,var(--color-blue-100),white 45%) 0%,transparent 65%),var(--color-section-white) }
 .pg-fees .hero-grid { display:grid;gap:var(--space-10);align-items:center }
 .pg-fees .hero-title { font-size:clamp(2.25rem,5vw,3.75rem);line-height:1;letter-spacing:var(--tracking-tighter);text-wrap:balance }
 .pg-fees .hero-actions { display:flex;flex-wrap:wrap;gap:var(--space-3) }

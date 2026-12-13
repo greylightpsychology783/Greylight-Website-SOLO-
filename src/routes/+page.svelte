@@ -284,7 +284,8 @@
 		}
 	}
 	.meet {
-		background: var(--color-section-white);
+		background: color-mix(in oklab, var(--color-brand-warm), white 62%);
+		padding-block: clamp(var(--space-12), 6vw, var(--space-20));
 	}
 	.meet-grid {
 		display: grid;

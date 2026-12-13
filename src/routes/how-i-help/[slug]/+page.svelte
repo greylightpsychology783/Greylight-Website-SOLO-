@@ -23,6 +23,16 @@
 					<a class="btn primary md" href={site.bookingLink}>Book a free call <Icon name="arrow" /></a>
 					<a class="btn secondary md" href="/how-i-help">All areas</a>
 				</div>
+				{#if c.concerns.length > 1}
+					<nav class="concern-chips" aria-label="Jump to a topic on this page">
+						<p class="concern-chips-label">Jump to</p>
+						<ul class="concern-chips-list">
+							{#each c.concerns as concern (concern.id)}
+								<li><a class="concern-chip" href="#{concern.id}">{concern.title} <Icon name="chevron-down" size={16} /></a></li>
+							{/each}
+						</ul>
+					</nav>
+				{/if}
 			</div>
 		</div>
 	</section>

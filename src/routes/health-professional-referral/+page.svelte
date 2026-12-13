@@ -196,7 +196,7 @@
 								{#if fileError || errors.documents}<p class="field-error" role="alert">{fileError || errors.documents}</p>{/if}
 							</div>
 
-							<div class="privacy-box flow" style="--flow-space: var(--space-2);">
+							<div class="privacy-box flow" style="--flow-space: var(--space-3);">
 								<h3>Privacy and confidentiality</h3>
 								<p>
 									Greylight Psychology takes the privacy of your patient's health information seriously.
@@ -316,8 +316,11 @@
 	.file-remove:hover {
 		color: var(--color-danger);
 	}
+	/* Breathing room around the privacy note so the upload, the note and the consent tick read as separate steps. */
 	.privacy-box {
-		padding: var(--space-4);
+		margin-top: var(--space-8);
+		margin-bottom: var(--space-4);
+		padding: var(--space-6);
 		border-radius: var(--radius-md);
 		background: color-mix(in oklab, var(--color-brand-warm), white 70%);
 	}
@@ -326,6 +329,10 @@
 	}
 	.privacy-box p {
 		font-size: var(--font-size-200);
+		line-height: 1.65;
+	}
+	.dropzone + .field-meta {
+		margin-top: var(--space-1);
 	}
 	.consent {
 		display: flex;

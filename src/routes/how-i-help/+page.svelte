@@ -25,7 +25,7 @@
 />
 
 <div class="pg-services">
-	<section class="page-hero page-hero--compact">
+	<section class="page-hero page-hero--compact hero-fill">
 		<div class="container container-md">
 			<div class="hero-text flow" style="--flow-space: var(--space-5);">
 				<p class="eyebrow">How I Help</p>

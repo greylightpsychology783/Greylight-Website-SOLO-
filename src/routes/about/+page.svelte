@@ -49,7 +49,7 @@
 />
 
 <div class="pg-about">
-	<section class="page-hero page-hero--compact page-hero--split page-hero--profile">
+	<section class="page-hero page-hero--compact page-hero--split page-hero--profile hero-fill">
 		<div class="container container-lg">
 			<nav class="breadcrumbs" aria-label="Breadcrumb">
 				<ol class="breadcrumb-list">

@@ -132,3 +132,5 @@
 @media(min-width:52rem) {
   .instagram .ig-grid { grid-template-columns:1fr 1.2fr }
 }
+/* The hero fills the screen, so the next section doesn't peek in at the bottom on taller screens. */
+.hero { min-height:calc(100svh - var(--nav-height));display:grid;align-content:center }

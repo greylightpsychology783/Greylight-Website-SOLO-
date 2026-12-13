@@ -11,7 +11,7 @@
 />
 
 <div class="pg-fees">
-	<section class="fees-hero">
+	<section class="fees-hero hero-fill">
 		<div class="container container-lg">
 			<div class="hero-grid">
 				<div class="hero-copy flow" style="--flow-space: var(--space-5);">

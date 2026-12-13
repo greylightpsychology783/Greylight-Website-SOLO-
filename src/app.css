@@ -354,3 +354,5 @@ main { padding-top:calc(var(--nav-height)) }
   .faq-grid { gap:var(--space-12) }
 }
 .faq-list { display:flex;flex-direction:column }
+/* Page headers fill the first screen, so the next section never peeks in at the bottom. */
+.hero-fill { min-height:calc(100svh - var(--nav-height));display:grid;align-content:center }

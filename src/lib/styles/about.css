@@ -107,3 +107,10 @@
 .pg-about .page-hero--profile { padding-top:clamp(var(--space-6),3vw,var(--space-10));padding-bottom:clamp(var(--space-8),4vw,var(--space-12)) }
 .pg-about .page-hero--profile .breadcrumbs { margin-bottom:var(--space-5) }
 .pg-about .page-hero--profile .portrait-column { width:min(100%,clamp(13rem,28vw,24rem),calc(100svh - var(--nav-height) - 8rem)) }
+/* Photo sits beside the text instead of out at the far edge: the text and photo are centred together. */
+@media (min-width:52.01rem) {
+  .pg-about .page-hero--profile { --about-photo: min(clamp(13rem,28vw,24rem),calc(100svh - var(--nav-height) - 8rem));--about-gap: clamp(var(--space-10),6vw,var(--space-20)) }
+  .pg-about .page-hero--profile .profile-main { grid-template-columns:minmax(0,38rem) var(--about-photo);justify-content:center;column-gap:var(--about-gap);align-items:center }
+  .pg-about .page-hero--profile .portrait-column { justify-self:stretch;width:100% }
+  .pg-about .page-hero--profile .breadcrumbs { width:min(100%,calc(38rem + var(--about-gap) + var(--about-photo)));margin-inline:auto }
+}

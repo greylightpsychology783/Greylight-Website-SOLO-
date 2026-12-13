@@ -12,7 +12,7 @@
 />
 
 <div class="pg-books">
-	<section class="books-hero">
+	<section class="books-hero hero-fill">
 		<div class="container container-md">
 			<div class="hero-copy">
 				<p class="eyebrow">Books &amp; guides</p>
